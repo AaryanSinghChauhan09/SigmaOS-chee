@@ -1,6 +1,6 @@
 ---
 name: sigmaos-chee-maintenance
-description: Maintain SigmaOS-chee (sigmaos): Maintain SigmaOS-chee implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-chee (sigmaos): Maintain SigmaOS-chee implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-chee Maintenance & Parity Skill
