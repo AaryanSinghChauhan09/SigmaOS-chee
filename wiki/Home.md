@@ -1,6 +1,6 @@
 # SigmaOS-chee
 
-SigmaOS -chee component.
+> Forked from SigmaOS/omachee (MIT). See `SIGMAOS_FORK.md`.
 
 ## Overview
 
