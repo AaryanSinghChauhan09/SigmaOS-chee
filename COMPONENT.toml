@@ -1,6 +1,6 @@
 [component]
 name = "sigmaos-chee"
-description = "> Forked from SigmaOS/omachee (MIT). See `SIGMAOS_FORK.md`"
+description = "SigmaOS component (fork of omacom/omachee)"
 id = "sigmaos-chee"
 kind = "component"
 license = "GPL-3.0-or-later"
