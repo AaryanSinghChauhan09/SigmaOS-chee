@@ -1,6 +1,6 @@
 # SigmaOS-chee Component Wiki
 
-SigmaOS SigmaOS-chee component
+Scaffold stub - chee component (implementation pending)
 
 ## Overview
 
