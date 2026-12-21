@@ -1,6 +1,6 @@
 [component]
 name = "sigmaos-chee"
-description = "Small Rust CLI component for SigmaOS"
+description = "Scaffold stub - chee component (implementation pending)"
 id = "sigmaos-chee"
 kind = "component"
 license = "GPL-3.0-or-later"
