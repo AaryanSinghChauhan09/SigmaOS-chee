@@ -1,7 +1,5 @@
 # SigmaOS-chee
 
-> Forked from SigmaOS/omachee (MIT). See `SIGMAOS_FORK.md`.
-
 ## Overview
 
 `SigmaOS-chee` is a SigmaOS component repository. It follows the fleet-wide

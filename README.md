@@ -1,6 +1,6 @@
 # SigmaOS-chee
 
-- **Description:** SigmaOS component (fork of omacom/omachee)
+- **Description:** Small Rust CLI component for SigmaOS
 - **Kind:** component
 - **Language:** Rust · **Maturity:** implemented
 - **Implementation:** Rust crate — 1 source file(s), ~50 non-empty LOC
