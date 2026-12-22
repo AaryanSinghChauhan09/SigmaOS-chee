@@ -1,6 +1,6 @@
 # SigmaOS-chee
 
-- **Description:** Small Rust CLI component for SigmaOS
+- **Description:** Scaffold stub - chee component (implementation pending)
 - **Kind:** component
 - **Language:** Rust · **Maturity:** implemented
 - **Implementation:** Rust crate — 1 source file(s), ~50 non-empty LOC
