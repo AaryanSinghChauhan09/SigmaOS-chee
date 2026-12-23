@@ -8,11 +8,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-chee
 - **Description:** Scaffold stub - chee component (implementation pending)
-- **Implementation:** Rust — 1 source file(s), ~50 LOC + 1 shell script(s), ~79 LOC
-- **Language:** rust · **Maturity:** Implemented
+- **Implementation:** 1 shell script(s), ~79 LOC
+- **Language:** shell · **Maturity:** Scaffold
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: regenerate README from component state (2026-12-23)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** chore(manifest): backfill language field (2026-12-23)
+- **Working tree:** clean
 
 ## Connection status
 
@@ -25,8 +25,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 ## What's next
 
-- **Declared maturity:** `Implemented`
-- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- **Declared maturity:** `Scaffold`
+- Implement the declared `[contract] provides` surface with real, tested code — no placeholders (see AGENTS.md).
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## AI agent rules for future development
