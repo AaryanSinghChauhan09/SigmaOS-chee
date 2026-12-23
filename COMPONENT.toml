@@ -1,6 +1,6 @@
 [component]
 name = "SigmaOS-chee"
-description = "Scaffold stub - chee component (implementation pending)"
+description = "chee component for SigmaOS — Cloudflare Worker static page (implementation pending)"
 id = "sigmaos-chee"
 kind = "component"
 language = "shell"
