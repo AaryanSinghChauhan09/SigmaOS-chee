@@ -3,6 +3,7 @@ name = "SigmaOS-chee"
 description = "Scaffold stub - chee component (implementation pending)"
 id = "sigmaos-chee"
 kind = "component"
+language = "shell"
 license = "GPL-3.0-or-later"
 
 [component.metadata]
