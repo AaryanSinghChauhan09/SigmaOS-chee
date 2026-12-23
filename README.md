@@ -10,9 +10,7 @@
 ## Quick start
 
 ```sh
-cargo build --release
-cargo run --release --
-# or install: cargo install --path .
+(no build recipe — see AGENTS.md)
 ```
 
 ## What's next
@@ -23,10 +21,7 @@ cargo run --release --
 ## Build & Test
 
 ```sh
-cargo build
-cargo test
-cargo clippy -- -D warnings
-cargo fmt --check
+(no build recipe — see AGENTS.md)
 ```
 
 ## Agent notes
