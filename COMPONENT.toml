@@ -1,5 +1,5 @@
 [component]
-name = "sigmaos-chee"
+name = "SigmaOS-chee"
 description = "Scaffold stub - chee component (implementation pending)"
 id = "sigmaos-chee"
 kind = "component"
