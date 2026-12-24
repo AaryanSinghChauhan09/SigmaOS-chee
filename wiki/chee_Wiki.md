@@ -1,6 +1,6 @@
 # SigmaOS-chee Component Wiki
 
-Scaffold stub - chee component (implementation pending)
+chee component for SigmaOS — Cloudflare Worker static page (implementation pending)
 
 ## Overview
 

@@ -2,7 +2,7 @@
 
 ## Overview
 
-`SigmaOS-chee` — Scaffold stub - chee component (implementation pending). It follows the fleet-wide
+`SigmaOS-chee` — chee component for SigmaOS — Cloudflare Worker static page (implementation pending). It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

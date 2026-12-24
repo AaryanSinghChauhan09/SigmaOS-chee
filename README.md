@@ -1,6 +1,6 @@
 # SigmaOS-chee
 
-- **Description:** Scaffold stub - chee component (implementation pending)
+- **Description:** chee component for SigmaOS — Cloudflare Worker static page (implementation pending)
 - **Kind:** component
 - **Language:** Rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 1 source file(s), ~50 non-empty LOC

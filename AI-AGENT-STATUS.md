@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-chee
-- **Description:** Scaffold stub - chee component (implementation pending)
+- **Description:** chee component for SigmaOS — Cloudflare Worker static page (implementation pending)
 - **Implementation:** 1 shell script(s), ~79 LOC
 - **Language:** shell · **Maturity:** Scaffold
 - **Tests:** no `tests/` dir · **CI workflows:** 1
